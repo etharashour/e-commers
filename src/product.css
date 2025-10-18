@@ -1,0 +1,227 @@
+/* 🔹 القسم الأساسي */
+section {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  margin: 50px auto;
+  text-decoration: none;
+}
+
+/* 🔹 العنوان */
+.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 30px;
+}
+.title > h1 {
+  font-size: 2.3rem;
+  font-weight: 550;
+  text-align: center;
+  letter-spacing: 0.2px;
+}
+
+/* 🔹 الكروت */
+.card {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+/* 🔹 كل كارت */
+.card-item {
+  display: flex;
+  flex-direction: column;
+  border-radius: 15px;
+  width: 30%;
+  min-width: 280px;
+  height: 600px; /* أطول من قبل */
+  transition: transform 0.3s ease;
+}
+.card-item:hover {
+  transform: translateY(-5px);
+}
+
+/* 🔹 الصور الخلفية */
+.img1,
+.img2,
+.img3 {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 500px; /* أطول من قبل */
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+
+/* الصور + الهوفر */
+.img1 {
+  background-image: url('https://cdn.shopify.com/s/files/1/0881/8609/3907/files/250118_Mud_still-life_launch6492.jpg?v=1743891979&width=526&height=639&crop=center');
+}
+.img1:hover {
+  background-image: url('https://cdn.shopify.com/s/files/1/0881/8609/3907/files/250118_Mud_still-life_launch6527_3.jpg?v=1752312942&width=526&height=639&crop=center');
+}
+
+.img2 {
+  background-image: url('https://cdn.shopify.com/s/files/1/0881/8609/3907/files/minis_all_together_f3_0fe3a2da-134a-4fa1-b2c9-cd6a0a2a1c14.jpg?v=1743871831&width=526&height=639&crop=center');
+}
+.img2:hover {
+  background-image: url('https://cdn.shopify.com/s/files/1/0881/8609/3907/files/Mud-logo-gif_grey_2_clean.gif?v=1743871831&width=1052&height=1277&crop=center');
+}
+
+.img3 {
+  background-image: url('https://cdn.shopify.com/s/files/1/0881/8609/3907/files/250118_Mud_still-life_launch6492_35.jpg?v=1743874650&width=526&height=639&crop=center');
+}
+.img3:hover {
+  background-image: url('https://cdn.shopify.com/s/files/1/0881/8609/3907/files/OSR06722_colour_ac2040dc-f32e-41dd-bf3a-cec5c533f907.jpg?v=1743874650&width=526&height=639&crop=center');
+}
+
+/* 🔹 النص */
+.details {
+  padding: 15px 10px;
+}
+.content {
+  text-align: start;
+}
+.content > h3 {
+  text-transform: uppercase;
+  font-size: 1rem;
+  margin-bottom: 5px;
+}
+.content > h4 {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+/* 🔹 الأزرار */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 15px;
+  align-items: center;
+  text-decoration: none;
+}
+.buttons > a {
+  width: 100%;
+  text-decoration: none;
+}
+.btn1,
+.btn2 {
+  border-radius: 8px;
+  cursor: pointer;
+  height: 45px; /* متساوي */
+  font-weight: 500;
+  font-size: 5px;
+  transition: 0.3s;
+  padding: 5px 0;
+  width: 100%;
+ 
+}
+
+/* زر التفاصيل */
+.btn1 {
+  background-color: transparent;
+  color: #0a0a0a;
+  border: 1px solid #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+   text-decoration: none;
+}
+.btn1:hover {
+  background-color: #000;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* زر الإضافة للسلة */
+.btn2 {
+  background-color: rgb(162, 54, 54);
+  color: #fff;
+  border: 1px solid #000;
+  
+}
+.btn2:hover {
+  background-color: #fff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* 🔹 ريسبونسيف للتابلت */
+@media (max-width: 1024px) {
+  .card-item {
+    width: 45%;
+    height: 500px;
+  }
+
+  .img1,
+  .img2,
+  .img3 {
+    height: 380px;
+  }
+}
+
+/* 🔹 ريسبونسيف للموبايل */
+@media (max-width: 768px) {
+  .title > h1 {
+    font-size: 1.8rem;
+  }
+
+  .card {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card-item {
+    width: 90%;
+    height: auto;
+  }
+
+  .img1,
+  .img2,
+  .img3 {
+    height: 330px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .btn1,
+  .btn2 {
+    width: 100%;
+    font-size: 13px;
+    height: 45px;
+  }
+}
+
+/* 🔹 للموبايل الصغير جدًا */
+@media (max-width: 480px) {
+  .img1,
+  .img2,
+  .img3 {
+    height: 350px;
+  }
+
+  .content > h3 {
+    font-size: 0.9rem;
+  }
+
+  .content > h4 {
+    font-size: 0.85rem;
+  }
+
+  .btn1,
+  .btn2 {
+    font-size: 12px;
+    height: 42px;
+  }
+}

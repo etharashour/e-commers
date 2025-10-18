@@ -1,0 +1,18 @@
+.textt{
+    width: 90%;
+    text-align: center;
+margin-top: 60px;
+margin-left: 5%;
+font-family: "Open Sans", sans-serif;
+
+
+}
+.textt> h1{
+    font-size:2.5rem;
+    font-weight: 450;
+    margin-bottom: 20px;
+    line-height: 40px;
+    text-align: center;
+    letter-spacing: 0.2px;
+ 
+}

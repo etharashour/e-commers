@@ -1,0 +1,241 @@
+/* 🎨 السكشن الأساسي */
+.section3 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 90%;
+  margin: 60px auto;
+  text-align: center;
+  box-sizing: border-box;
+  flex-wrap: wrap; /* علشان ينزل تحت بعض في الشاشات الصغيرة */
+  margin-bottom: 200px;
+}
+
+/* 🧩 كل ديف داخل السكشن */
+.section3-div1,
+.section3-div2 {
+  flex: 1;
+  max-width: 48%;
+}
+
+/* 🖼️ الصورة */
+.section3-div1 img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+} 
+
+
+
+/* 📱 الشاشات الصغيرة */
+@media (max-width: 900px) {
+  .section3 {
+    flex-direction: column; /* 👈 يخلي الصورة فوق والنص تحت */
+    text-align: center;
+  }
+
+  .section3-div1,
+  .section3-div2 {
+    max-width: 100%;
+    width: 100%;
+    margin-bottom: 40px;
+  }
+
+  .section3-div1 img {
+    width: 100%;
+    max-width: 700px;
+  }
+}
+
+/* 💻 الشاشات المتوسطة (تابلت أو لاب صغير) */
+@media (min-width: 901px) and (max-width: 1366px) {
+  .section3 {
+    flex-direction: row;
+    gap: 30px;
+    margin-left: 10px;
+  }
+
+  .section3-div1,
+  .section3-div2 {
+    max-width: 45%;
+  }
+
+  .section3-div1 img {
+    max-width: 100%;
+  }
+}
+
+.section5{
+  width: 90%;
+  height: 30vh;
+  text-align: center;
+  background-color: rgb(255, 253, 253);
+  color: rgb(13, 13, 13);
+  margin: 360px auto;
+  font-size: 2.8rem;
+  font-weight: 2000;
+  margin-top: -200px;
+}
+.section5-div2>a>button {
+   background-color: rgb(16, 16, 16);
+    color: rgb(248, 243, 243);
+    border: 1px solid rgb(8, 8, 8);
+    cursor: pointer;
+    height: 45px;
+    font-weight: 500;
+    font-size: 12px;
+    width: 150px;
+    border-radius: 10px;
+    transition: 0.3s;
+    position: relative;
+    left: 0;
+}
+.section5-div1>h1{
+  padding-top: 40px;
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 60px;
+  text-align: center;
+  letter-spacing: 0.2px;
+}
+
+.section6 {
+  position: relative;
+  width: 90%;
+  height: 100vh; /* يغطي الشاشة بالكامل */
+  overflow: hidden;
+  border-radius: 30px;
+}
+
+/* 🎥 الفيديو */
+.section6 .bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* يخلي الفيديو يغطي الخلفية */
+  z-index: -1; /* وراه */
+
+}
+/* 📱 موبايل */
+@media (max-width: 768px) {
+  .section6-content h1 {
+    font-size: 2rem;
+  }
+  .section6-content p {
+    font-size: 1rem;
+  }
+}
+.section6-div1{
+  color: white;
+  font-size: 2rem;
+
+}
+.section6-div1>h1{
+  padding-top: 250px;
+  position: relative;
+  left: 50px;
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 60px;
+  letter-spacing: 0.2px;
+}
+.section6-div1>span{
+  position: relative;
+  left: 280px;
+  top: -110px;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 0px;
+ 
+}
+.section7 {
+  width: 90%;
+  height: 100vh;
+  margin: 80px auto;
+  display: flex;
+  flex-direction: column; /* يخلي الديفين الكبار تحت بعض */
+  gap: 40px;
+  text-align: center;
+}
+.section7-div1{
+  width: 90%;
+height: 5vh;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  align-items: center;
+}
+
+.section7-div11>h1{
+  font-size: 40px;
+  font-weight: 550;
+}
+.section7-div22>a>button {
+    background-color: rgba(251, 246, 246, 0);
+    color: rgb(8, 8, 8);
+    border: 1px solid rgb(8, 8, 8);
+    cursor: pointer;
+    height: 40px;
+    font-weight: 500;
+    font-size: 12px;
+    width: 160px;
+    border-radius: 20px;
+    transition: 0.3s;
+    position: relative;
+    left: 0;
+}
+.section7-div22>a>button:hover {
+    background-color: rgb(8, 8, 8);
+    color: white;
+    border: 1px solid rgb(8, 8, 8);
+    transform: scale(1.05);
+}
+
+/* 🖼️ الصور الأربعة */
+.section7-div2 {
+  width: 90%;
+  height: 90vh;
+  display: flex;
+  margin: 60px auto;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap; /* يخليهم ينزلوا تحت بعض في الشاشات الصغيرة */
+}
+
+.section7-div222 img {
+  height: 70vh;
+  width: 260px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+/* 📱 ريسبونسيف */
+@media (max-width: 900px) {
+  .section7-div11 h1 {
+    font-size: 30px;
+  }
+
+  .section7-div22 a button {
+    width: 130px;
+    font-size: 12px;
+  }
+
+  .section7-div222 img {
+    width: 45%; /* يخلي صورتين في السطر */
+    height: 200px;
+  }
+}
+
+@media (max-width: 600px) {
+  .section7-div222 img {
+    width: 90%; /* يخلي كل صورة تاخد صف لوحدها */
+    height: 220px;
+  }
+}

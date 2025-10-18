@@ -1,0 +1,156 @@
+.section7 {
+  width: 90%;
+  height: 100vh;
+  margin: 80px auto;
+  display: flex;
+  flex-direction: column; /* يخلي الديفين الكبار تحت بعض */
+  gap: 40px;
+  text-align: center;
+  position: relative;
+}
+.section7-div1{
+ width: 88%;
+  height: 5vh;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  align-items: center;
+  margin-left: 5%;
+}
+
+.section7-div11> h1{
+  font-size: 60px;
+  font-weight: 550;
+}
+.section7-div22>a>button {
+    background-color: rgba(251, 246, 246, 0);
+    color: rgb(8, 8, 8);
+    border: 1px solid rgb(8, 8, 8);
+    cursor: pointer;
+    height: 40px;
+    font-weight: 500;
+    font-size: 12px;
+    width: 170px;
+    border-radius: 20px;
+    transition: 0.3s;
+ 
+}
+.section7-div22>a>button:hover {
+    background-color: rgb(8, 8, 8);
+    color: white;
+    border: 1px solid rgb(8, 8, 8);
+    transform: scale(1.05);
+}
+
+/* 🖼️ الصور الأربعة */
+.section7-div2 {
+  width: 90%;
+  height: 90vh;
+  display: flex;
+  margin: 60px auto;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap; /* يخليهم ينزلوا تحت بعض في الشاشات الصغيرة */
+}
+
+.section7-div222 {
+  flex: 0 1 calc(25% - 15px); /* للشاشات الكبيرة: 4 صور جمب بعض */
+}
+
+.section7-div222 img {
+  height: 70vh;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+/* 📱 ريسبونسيف */
+@media (max-width: 900px) {
+  .section7-div11 h1 {
+    font-size: 40px;
+  }
+
+  .section7-div22 a button {
+    width: 130px;
+    font-size: 12px;
+  }
+
+  .section7-div222 {
+    flex: 0 1 calc(50% - 10px); /* للشاشات الصغيرة: صورتين جمب بعض */
+  }
+
+  .section7-div222 img {
+    height: 500px; /* تقليل الارتفاع للشاشات الصغيرة */
+  }
+ .section7-div222{
+margin: auto;
+ }
+}
+@media (min-width:500px),(max-width: 700px) {
+  .section7{
+    margin-bottom: 220px;
+  }
+   .section7-div11 h1 {
+    font-size: 40px;
+  }
+
+  .section7-div22 a button {
+    width: 130px;
+    font-size: 12px;
+  }
+
+
+  .section7-div222 img {
+    height: 320px; /* تقليل الارتفاع للشاشات الصغيرة */
+  }
+ .section7-div222{
+margin: auto;
+ } 
+
+}
+@media (min-width:900px),(max-width: 1400px) {
+.section7{
+  margin: 0 auto;
+}
+   .section7-div11 h1 {
+    font-size: 50px;
+  }
+
+  .section7-div22 a button {
+    width: 130px;
+    font-size: 12px;
+  }
+
+
+  .section7-div222 img {
+    height: 320px; /* تقليل الارتفاع للشاشات الصغيرة */
+  }
+ .section7-div222{
+margin: auto;
+ }
+ }
+
+@media (max-width:500px) {
+   .section7-div11 h1 {
+    font-size: 30px;
+  }
+
+  .section7-div22 a button {
+    width: 130px;
+    font-size: 12px;
+  }
+
+  .section7-div222 {
+    flex: 0 1 calc(50% - 10px); /* للشاشات الصغيرة: صورتين جمب بعض */
+  }
+
+  .section7-div222 img {
+    height: 300px; /* تقليل الارتفاع للشاشات الصغيرة */
+  }
+ .section7-div222{
+margin: auto;
+ } 
+
+}

@@ -1,0 +1,47 @@
+
+.header{
+  width: 90%;
+  height:87vh;
+background-image:url('https://cdn.shopify.com/s/files/1/0881/8609/3907/files/PIC08866_222.jpg?v=1751204429'); 
+margin-left: 5%;
+background-size: cover;
+margin-top: 80px;
+border-radius: 15px;
+background-repeat: no-repeat;
+background-position: center;
+
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    width: 100%;
+    height: 100%;
+margin: 3%;
+   
+}
+.text> h1{
+    font-size: 70px;
+    color: white;
+    font-weight: 800;
+    margin-bottom: 20px;
+    line-height: 60px;
+    text-align: start;
+    letter-spacing: 0.2px;
+ 
+}   
+.text> a > button{
+    padding: 15px 30px;
+    font-size: 15px;
+    background-color: rgb(255, 253, 253);
+    color: rgb(5, 5, 5);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 170px;
+    height: 50px;
+     font-family: "Merriweather", serif;
+     letter-spacing: 1px;
+}   

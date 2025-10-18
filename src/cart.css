@@ -1,0 +1,84 @@
+/* تنسيقات صفحة العربة - مطابقة للصورة */
+.cart-page {
+  min-height: 100vh;
+  position: relative;
+  background-color: #f4f4f4; /* خلفية عامة رمادية فاتحة */
+  overflow: hidden;
+}
+
+.cart-background {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.background-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(50%) brightness(0.8); /* تأثير رمادي خفيف زي الصورة */
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.cart-overlay {
+  position: relative;
+  z-index: 2;
+  background: white;
+  border-radius: 10px;
+  padding: 2rem;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+}
+
+.empty-cart-message h2 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 1rem;
+  font-weight: normal;
+}
+
+.empty-cart-message p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.continue-shopping-btn {
+  display: inline-block;
+  background: black;
+  color: white;
+  padding: 1rem 2rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 0;
+  transition: background 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.continue-shopping-btn:hover {
+  background: #333;
+  color: white;
+}
+
+/* لو فيه عناصر، التنسيقات القديمة (مخفية حالياً) */
+.cart-items {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  display: none; /* مخفي حالياً عشان العربة فارغة */
+}
+
+/* باقي التنسيقات القديمة للعناصر لو أضفتيها لاحقاً... */

@@ -1,0 +1,148 @@
+.top-banner {
+  background-color: black;
+  color: white;
+  text-align: center;
+  font-size: 16px;
+  padding: 5px 0;
+  letter-spacing: 0.5px;
+  
+}
+
+/* ============== NAVBAR ============== */
+.navbar {
+    width: 100%;
+    height: 80px;
+  position: fixed;
+  z-index: 100;
+   background-color: white;
+   top : 0;
+}
+ .container{
+  width: 90%;
+ display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  margin: 0 auto;
+ }
+.logo {
+  height: 35px;
+}
+
+/* center */
+.nav-center {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.weather-btn {
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  background: none;
+  font-size: 12px;
+  padding: 6px 16px;
+  cursor: default;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  font-size: 20px;
+  transition: 0.3s;
+  font-family:  ui-sans-serif, system-ui, sans-serif;
+line-height: 21px;
+letter-spacing: 1.5px;
+}
+
+.nav-links a:hover {
+  opacity: 0.5;
+}
+
+.nav-links a.active {
+  font-weight: 700;
+}
+
+/* right */
+.bag-btn {
+  border: 1px solid #000;
+  background: none;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+  color: #000;
+}
+
+.bag-btn:hover {
+  background-color: black;
+  color: white;
+}
+
+.bag-btn span {
+  margin-left: 5px;
+  font-weight: bold;
+}
+
+/* menu icon */
+.menu-icon {
+  display: none;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* ============== RESPONSIVE ============== */
+@media (max-width: 900px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-center {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    background: white;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+    border-top: 1px solid #ddd;
+    z-index: 10;
+  }
+
+  .nav-center.open {
+    display: flex;
+  }
+
+  .weather-btn {
+    font-size: 12px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .nav-links a {
+    padding: 8px 0;
+    width: 100%;
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .nav-links a:hover {
+    opacity: 0.6;
+  }
+}

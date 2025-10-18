@@ -1,0 +1,105 @@
+.carousel-container {
+  width: 100%;
+  max-width: 600px;
+  min-height: 320px;
+  background-color: #f4f4f4;
+  padding: 40px 30px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  position: relative;
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+/* النصوص */
+.carousel-slide {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-top {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.slide-title {
+  font-size: 26px;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 15px;
+  line-height: 1.3;
+}
+
+.slide-desc {
+  font-size: 15px;
+  color: #222;
+  margin: 6px 0;
+  line-height: 1.5;
+}
+
+/* أزرار التنقل */
+.carousel-controls {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.carousel-controls button {
+  background-color: #111;
+  color: #fff;
+  border: none;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.carousel-controls button:hover {
+  background-color: #444;
+  transform: scale(1.1);
+}
+
+/* 📱 ريسبونسيف للموبايل */
+@media (max-width: 600px) {
+  .carousel-container {
+    padding: 25px 20px;
+    max-width: 90%;
+    height: auto;
+  }
+
+  .slide-title {
+    font-size: 20px;
+  }
+
+  .slide-desc {
+    font-size: 14px;
+  }
+
+  .carousel-controls button {
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+  }
+}
